@@ -12,9 +12,9 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.alumcorp.com",
   email: "Security@alumcorpco.com",
   /** Display format; standard (xxx) xxx-xxxx reads as an established business line. */
-  phone: "(561) 933-4479",
-  phoneHref: "tel:+15619334479",
-  phoneE164: "+1-561-933-4479",
+  phone: "(561) 541-3327",
+  phoneHref: "tel:+15615413327",
+  phoneE164: "+1-561-541-3327",
   fax: "(954) 915-4229",
   faxE164: "+1-954-915-4229",
   license: "B3600338",
